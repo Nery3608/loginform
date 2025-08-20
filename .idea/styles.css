@@ -1,0 +1,31 @@
+p {
+    margin-left: 650px;
+}
+
+h1 {
+    margin-left: 650px;
+    font-family: "Javanese Text", cursive ;
+}
+
+.User-name {
+    color: black;
+    margin-left: 650px;
+}
+
+.Password {
+    color: aliceblue;
+    margin-left: 650px;
+}
+
+.submit {
+    color: darkslategrey;
+    margin-left: 750px;
+}
+
+.check {
+    margin-left: 700px;
+}
+body {
+     background: radial-gradient(circle, lightseagreen, black);
+}
+
